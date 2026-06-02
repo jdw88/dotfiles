@@ -2,8 +2,6 @@ cask_args appdir: '/Applications'
 
 tap 'aws/tap'
 tap 'homebrew/bundle'
-tap 'homebrew/cask-drivers'
-tap 'homebrew/cask-fonts'
 tap 'hashicorp/tap'
 tap 'warrensbox/tap'
 
